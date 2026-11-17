@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Horario | Biblioteca IES</title>
+  <link rel="stylesheet" href="/css/estilos.css">
+</head>
+<body>
+<%- include('partials/cabecera') %>
+
+<h1><%= titulo %></h1>
+<table>
+  <thead>
+    <tr>
+      <th>Día</th>
+      <th>Horas</th>
+    </tr>
+  </thead>
+  <tbody>
+    <% horario.forEach(fila => { %>
+      <tr>
+        <td><%= fila.dia %></td>
+        <td><%= fila.horas %></td>
+      </tr>
+    <% }) %>
+  </tbody>
+</table>
+
+<%- include('partials/pie') %>
+</body>
+</html>
