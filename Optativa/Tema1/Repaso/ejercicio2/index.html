@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Pistas deportivas</title>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>Pistas disponibles</h1>
+    <p id="estado">Estado: abierta para reservas.</p>
+    <img id="fotoPista" src="pista1.jpg" alt="Pista deportiva" width="300">
+    <button onclick="alternarFoto()">Alternar Foto</button>
+
+    <h2>Turnos del día</h2>
+    <ul id="turnos">
+    <li>18:00 - Pista Central</li>
+    <li>19:00 - Pista Norte</li>
+    </ul>
+
+    <button onclick="cambiarEstado()">Cambiar Estado</button>
+    <button onclick="anadirTurno()">Añadir Turno</button>
+    <button onclick="eliminarUltimoTurno()">Eliminar Último Turno</button>
+    -
+    <button onclick="anadirTurnoAleatorio()">Añadir Turno Aleatorio</button>
+
+    <input type="text" id="nuevoTurno" placeholder="Ej: 21:00 - Pista Sur">
+    <button onclick="anadirTurnoPersonalizado()">Añadir Turno Personalizado</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
